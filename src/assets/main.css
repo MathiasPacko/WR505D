@@ -1,0 +1,59 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Netflix Theme Colors */
+:root {
+  --netflix-red: #E50914;
+  --netflix-black: #141414;
+  --netflix-dark-gray: #1F1F1F;
+  --netflix-light-gray: #2F2F2F;
+}
+
+/* Custom styles - Netflix Theme */
+.btn-primary {
+  @apply bg-[#E50914] text-white px-6 py-3 rounded font-semibold hover:bg-[#f40612] transition-all duration-300 transform hover:scale-105;
+}
+
+.btn-secondary {
+  @apply bg-gray-700 text-white px-6 py-3 rounded font-semibold hover:bg-gray-600 transition-all duration-300;
+}
+
+.btn-danger {
+  @apply bg-red-700 text-white px-6 py-3 rounded font-semibold hover:bg-red-600 transition-all duration-300;
+}
+
+.card {
+  @apply bg-[#1F1F1F] rounded-lg shadow-xl p-6 border border-gray-800 hover:border-[#E50914] transition-all duration-300;
+}
+
+.input-field {
+  @apply w-full px-4 py-3 border border-gray-700 bg-[#2F2F2F] text-white rounded-md focus:outline-none focus:ring-2 focus:ring-[#E50914] focus:border-transparent transition-all;
+}
+
+.label {
+  @apply block text-sm font-medium text-gray-300 mb-2;
+}
+
+/* Movie Card Hover Effect */
+.movie-card {
+  @apply transition-all duration-300 transform hover:scale-105 hover:z-10;
+}
+
+/* Scrollbar Styling */
+::-webkit-scrollbar {
+  width: 12px;
+}
+
+::-webkit-scrollbar-track {
+  background: #141414;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #E50914;
+  border-radius: 6px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #f40612;
+}
